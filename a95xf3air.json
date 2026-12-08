@@ -1,17 +1,17 @@
 [
   {
-    "datetime": 1792325440,
+    "datetime": 1796716403,
     "files": [
       {
-        "filename": "lineage-23.2-20261018-UNOFFICIAL-a95xf3air.zip",
-        "os_patch_level": "2026-09-01",
-        "os_sdk_level": 36,
-        "sha256": "635170e54b86fb13ce882193be34b231b80cf50ae825cb06f73d4625d3aed2b4",
-        "size": 729886360,
-        "url": "https://github.com/MrArtemSid/OTA/releases/download/a95xf3air/lineage-23.2-20261018-UNOFFICIAL-a95xf3air.zip"
+        "filename": "lineage-24.0-20261208-UNOFFICIAL-a95xf3air.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37,
+        "sha256": "c7a946027081ce4b93d65ba93268a3c68c33a64636377217e077fe579a71b19d",
+        "size": 655668854,
+        "url": "https://github.com/MrArtemSid/OTA/releases/download/a95xf3air/lineage-24.0-20261208-UNOFFICIAL-a95xf3air.zip"
       }
     ],
     "type": "UNOFFICIAL",
-    "version": "23.2"
+    "version": "24.0"
   }
 ]
